@@ -6,17 +6,14 @@
   <title>S Sandhya Rani — The model has to fit first</title>
   <meta name="description" content="S Sandhya Rani is an R&D machine learning engineer at Qualcomm and a Master's graduate of IIT Hyderabad. She works on LLM inference, sensitivity analysis, and memory-efficient model execution.">
   <meta name="theme-color" content="#f5f3ed">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Sandhya Rani home">
-      <img src="images/photo.jpg" width="84" height="84" alt="">
+      <img src="images/photo.jpg?v=4" width="84" height="84" alt="">
       <span class="brand-text">
         <strong>S Sandhya Rani</strong>
         <small>R&amp;D Machine Learning Engineer at Qualcomm · Master's, IIT Hyderabad · Speaker</small>
@@ -102,8 +99,8 @@
     <section class="block-section wrap" id="work">
       <div class="section-head">
         <div>
-          <p class="eyebrow">01 / Four pieces of work</p>
-          <h2>The work, <em>at a glance.</em></h2>
+          <p class="eyebrow">01 / Roles</p>
+          <h2>Experience, <em>at a glance.</em></h2>
         </div>
         <p class="section-note">Start with the result. Open a card for the longer version and the links.</p>
       </div>
@@ -149,9 +146,9 @@
             </svg>
           </div>
           <div class="work-body">
-            <h3>Upstream, where the runtime is</h3>
+            <h3>Open source contributions</h3>
             <p>Mistral in Olive-Recipes, Gamma SFixed16 in ONNX Runtime QNN, and BERT workflows aimed at QAIRT.</p>
-            <p class="stat"><strong>3</strong><span>upstream contributions</span></p>
+            <p class="stat"><strong>3</strong><span>open source contributions</span></p>
             <p class="stat-note">Two of them are public commits. The third is the BERT workflow.</p>
             <p class="venue">Qualcomm R&amp;D · open source</p>
             <button class="dig" type="button" data-open="dlg-oss">Read the work <span aria-hidden="true">↗</span></button>
@@ -196,6 +193,68 @@
             <p class="stat-note">A short remote internship, with the product team.</p>
             <p class="venue">Hopnob Enterprises · May – June 2023</p>
             <button class="dig" type="button" data-open="dlg-hopnob">Read the work <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+
+        <article class="work-card tone-slate">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="18" y="36" width="72" height="58" rx="10" fill="#fff" stroke="#282333"/>
+              <text x="54" y="70" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">LLM</text>
+              <rect x="104" y="36" width="72" height="58" rx="10" fill="#fff" stroke="#282333"/>
+              <text x="140" y="70" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Vision</text>
+              <rect x="190" y="36" width="72" height="58" rx="10" fill="#282333"/>
+              <text x="226" y="64" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">AI100</text>
+              <text x="226" y="80" text-anchor="middle" font-size="10" font-family="DM Sans, Arial" fill="#f5f3ed">Ultra</text>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>LLMs and vision, on Cloud AI100</h3>
+            <p>End-to-end inference for GPT-2 Large, Llama 3.1, Whisper, Stable Diffusion, and RCNNs on Cloud AI100 and AI100 Ultra.</p>
+            <p class="phrase">On the chip.</p>
+            <p class="stat-note">PyTorch, ONNX, and the QNN SDK.</p>
+            <p class="venue">Qualcomm R&amp;D · Sept 2024 – now</p>
+            <button class="dig" type="button" data-open="dlg-ai100">Read the work <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+
+        <article class="work-card tone-purple">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="24" y="28" width="150" height="74" rx="10" fill="#fff" stroke="#282333"/>
+              <text x="36" y="52" font-size="11" font-family="DM Sans, Arial" fill="#282333">SDK docs</text>
+              <rect x="36" y="62" width="110" height="6" rx="3" fill="#282333"/>
+              <rect x="36" y="76" width="80" height="6" rx="3" fill="#282333" opacity=".4"/>
+              <rect x="188" y="46" width="68" height="40" rx="10" fill="#282333"/>
+              <text x="222" y="70" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#f5f3ed">Chat</text>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>A chatbot for the SDK docs</h3>
+            <p>It reads Markdown and PDF files and answers internal questions about the SDK documentation.</p>
+            <p class="phrase">From the docs.</p>
+            <p class="stat-note">LangChain, Sentence Transformers, ChromaDB, and Ollama.</p>
+            <p class="venue">Qualcomm R&amp;D · Sept 2024 – now</p>
+            <button class="dig" type="button" data-open="dlg-docs">Read the work <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+
+        <article class="work-card tone-lime">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="36" y="28" width="208" height="74" rx="12" fill="#fff" stroke="#282333"/>
+              <rect x="52" y="48" width="70" height="8" rx="4" fill="#282333"/>
+              <rect x="52" y="64" width="120" height="8" rx="4" fill="#282333" opacity=".35"/>
+              <rect x="52" y="80" width="90" height="8" rx="4" fill="#282333" opacity=".35"/>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>Healthcare systems, kept reliable</h3>
+            <p>Infrastructure work for scalability and reliability, with the teams shipping the healthcare product.</p>
+            <p class="phrase">In production.</p>
+            <p class="stat-note">Associate system engineer.</p>
+            <p class="venue">Docon Technologies · Oct 2019 – Jan 2021</p>
+            <button class="dig" type="button" data-open="dlg-docon">Read the work <span aria-hidden="true">↗</span></button>
           </div>
         </article>
       </div>
@@ -279,7 +338,6 @@
           <p class="eyebrow">03 / In the room</p>
           <h2>Out of the notes. <em>Into the room.</em></h2>
         </div>
-        <p class="section-note">One faculty session so far. The hour stayed on a single failure mode.</p>
       </div>
       <article class="talk">
         <p class="eyebrow">June 2025 · PVPSIT</p>
@@ -349,15 +407,15 @@
     <section class="about" id="about">
       <div class="wrap about-grid">
         <div>
-          <img class="portrait-lg" src="images/photo.jpg" width="420" height="520" alt="Sandhya Rani">
+          <img class="portrait-lg" src="images/photo.jpg?v=4" width="420" height="520" alt="Sandhya Rani">
           <p class="eyebrow">06 / The person at the keyboard</p>
           <h2>On-device models. Smaller memory. <em>Same task.</em></h2>
-          <p class="sig">Sandhya <span aria-hidden="true">✳</span></p>
+          <p class="sig">Sandhya <span aria-hidden="true">♥</span></p>
         </div>
         <div class="about-copy">
           <p>I’m an R&amp;D Machine Learning Engineer at Qualcomm and a Master’s graduate from the Indian Institute of Technology Hyderabad, with a strong interest in large language models, efficient AI systems, and applied machine learning.</p>
           <p>My work focuses on LLM inference optimization, sensitivity analysis, and memory-efficient model execution. I developed a deferred weight-loading approach that loads model weights only when a step needs them, contributing to a 90% reduction in peak RAM.</p>
-          <p>Alongside that, I upstreamed model support in Microsoft Olive-Recipes and ONNX Runtime QNN, and built custom operators in DirectML for ARM-based Windows on Snapdragon devices.</p>
+          <p>Alongside that, I made open source contributions to Microsoft Olive-Recipes and ONNX Runtime QNN, ran LLM and vision models on Cloud AI100, and built custom operators in DirectML for ARM-based Windows on Snapdragon devices.</p>
           <figure class="quote">
             <figcaption>A line from the work</figcaption>
             <p id="line">Load the weight when the step needs it. The rest of the model can wait.</p>
@@ -396,7 +454,7 @@
 
   <footer class="wrap site-footer">
     <a class="brand" href="#top" aria-label="Sandhya Rani home">
-      <img src="images/photo.jpg" width="84" height="84" alt="">
+      <img src="images/photo.jpg?v=4" width="84" height="84" alt="">
       <span class="brand-text">
         <strong>S Sandhya Rani</strong>
         <small>Hyderabad · Qualcomm · IIT Hyderabad</small>
@@ -429,9 +487,9 @@
   <dialog id="dlg-oss" class="sheet">
     <button class="sheet-close" type="button" data-close>Close</button>
     <p class="eyebrow">Qualcomm R&amp;D · open source</p>
-    <h2>Upstream, where the runtime is</h2>
+    <h2>Open source contributions</h2>
     <ul>
-      <li>Upstreamed Mistral support in Microsoft Olive-Recipes and conducted sensitivity analysis for QAIRT, enabling optimized AI model deployment and improved inference performance on Snapdragon NPUs. <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">View the commit ↗</a></li>
+      <li>Contributed Mistral support in Microsoft Olive-Recipes and conducted sensitivity analysis for QAIRT, enabling optimized AI model deployment and improved inference performance on Snapdragon NPUs. <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">View the commit ↗</a></li>
       <li>Implemented Gamma SFixed16 support in ONNX Runtime QNN, extending support for quantized model inference on Qualcomm Snapdragon NPUs. <a href="https://github.com/onnxruntime/onnxruntime-qnn/commit/c479557329c9a756e40d94db22a7ea0711b290ed">View the commit ↗</a></li>
       <li>Developed model configurations and inference optimization workflows for Intel-BERT and Google-BERT in Microsoft Olive (now Olive-Recipes), enabling efficient model evaluation and improving inference performance compared to QAIRT.</li>
     </ul>
@@ -445,6 +503,34 @@
       <li>Developed a RAG-based insurance accelerator automating claim approvals and denials using Azure OpenAI and Sentence Transformers.</li>
       <li>Improved system accuracy by implementing a sliding window technique with LlamaIndex.</li>
       <li>Integrated with Azure AI for data management and deployed via FastAPI with a Streamlit interface.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-ai100" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Qualcomm R&amp;D · Sept 2024 – now · India</p>
+    <h2>LLMs and vision, on Cloud AI100</h2>
+    <ul>
+      <li>Engineered end-to-end solutions for inferencing LLMs (for example GPT-2 Large, Llama 3.1, and Whisper) and computer vision models (for example Stable Diffusion and RCNNs) on Cloud AI100 and AI100 Ultra using PyTorch, ONNX, and the QNN SDK.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-docs" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Qualcomm R&amp;D · Sept 2024 – now · India</p>
+    <h2>A chatbot for the SDK docs</h2>
+    <ul>
+      <li>Built a RAG-based chatbot that processes Markdown and PDF files to answer internal queries on SDK documentation using LangChain, Sentence Transformers, ChromaDB, and Ollama.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-docon" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Associate system engineer · Docon Technologies · Oct 2019 – Jan 2021 · India</p>
+    <h2>Healthcare systems, kept reliable</h2>
+    <ul>
+      <li>Worked on optimizing infrastructure for scalability and reliability, to improve performance.</li>
+      <li>Collaborated with cross-functional teams to design and implement robust system architectures, ensuring seamless delivery of healthcare solutions.</li>
     </ul>
   </dialog>
 
