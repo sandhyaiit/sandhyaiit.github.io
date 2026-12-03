@@ -614,7 +614,7 @@ input[type="range"] {
 .chips > li {
   background: #fff;
   color: var(--ink);
-  border: 1px solid var(--ink);
+  border: 1px solid var(--line);
   border-radius: 14px;
   padding: 0.72rem 0.8rem;
   font-size: 0.95rem;
@@ -623,9 +623,9 @@ input[type="range"] {
 }
 
 .chips-ink > li {
-  background: var(--ink);
-  color: var(--paper);
-  border-color: var(--ink);
+  background: #e4e0d8;
+  color: var(--ink);
+  border-color: #d4cfc6;
 }
 
 .chips > li:hover { transform: translateY(-3px); }
