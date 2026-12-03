@@ -3,277 +3,647 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>S Sandhya Rani</title>
-  <meta name="description" content="Sandhya Rani, machine learning engineer at Qualcomm R&D. Models that have to fit the device, plus the projects behind that work.">
+  <title>S Sandhya Rani — The model has to fit first</title>
+  <meta name="description" content="S Sandhya Rani is an R&D machine learning engineer at Qualcomm and a Master's graduate of IIT Hyderabad. She works on LLM inference, sensitivity analysis, and memory-efficient model execution.">
+  <meta name="theme-color" content="#f5f3ed">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="#home">Sandhya Rani</a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#work">Work Experience</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Sandhya Rani home">
+      <img src="images/photo.jpg" width="84" height="84" alt="">
+      <span class="brand-text">
+        <strong>S Sandhya Rani</strong>
+        <small>R&amp;D Machine Learning Engineer at Qualcomm · Master's, IIT Hyderabad · Speaker</small>
+        <small class="mission">Making large models fit the device they have to run on.</small>
+      </span>
+    </a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#speaker">Speaker</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#lab">Lab</a>
+      <a href="#now">Now</a>
+      <a href="#about">About</a>
     </nav>
+    <a class="nav-cta" href="#short">The short version <span aria-hidden="true">↗</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </header>
 
-  <main id="home">
-    <section class="hero wrap">
-      <img class="portrait" src="images/photo.jpg" width="280" height="280" alt="Sandhya Rani">
-      <div>
-        <p class="kicker">Hyderabad</p>
-        <h1>S Sandhya Rani</h1>
-        <p class="role">R&amp;D Machine Learning Engineer at Qualcomm. Master's graduate from the Indian Institute of Technology Hyderabad (IIT Hyderabad). I work on making large language models more efficient, with a focus on inference optimization, sensitivity analysis, and memory-efficient model execution.</p>
-        <ul class="contact">
-          <li><span>Email</span><a href="mailto:sranisandhya@gmail.com">sranisandhya@gmail.com</a></li>
-          <li><span>GitHub</span><a href="https://github.com/sandhyaiit">sandhyaiit</a></li>
-          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sandhya-rani-191100207">sandhya-rani</a></li>
-        </ul>
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="topline">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Sandhya Rani / LLM inference, on-device AI, model efficiency</p>
+        <p class="edition">Field notes · 2026</p>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>The model has to <em>fit</em> first.</h1>
+          <p class="lead">Before a large language model can answer on a laptop or a phone, it has to live in the memory that device actually has. I work on that layer: inference, sensitivity, and execution that does not ask for the whole model at once.</p>
+          <p>When it does not fit, the model never starts, or it starts and then runs out of room. Getting it right means deciding which weights load, when, and what can be compressed without losing the task.</p>
+          <p class="focus-line">My focus: LLM inference, memory-efficient execution, and sensitivity analysis.</p>
+          <div class="actions">
+            <a class="btn-dark" href="#work">Explore the work <span aria-hidden="true">↘</span></a>
+            <a class="btn-text" href="https://github.com/sandhyaiit">Projects on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="script-line">Fit first. Then answer. <svg viewBox="0 0 46 28" width="46" height="28" aria-hidden="true"><path d="M2 20c10-2 16-12 22-16 2 6 6 10 14 12" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M34 12l6 4-6 2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></p>
+        </div>
+
+        <figure class="hero-art">
+          <svg viewBox="0 0 640 540" role="img" aria-label="Concept drawing of a runtime loading one model weight at a time">
+            <rect x="16" y="12" width="608" height="500" rx="64" fill="#e6def6"/>
+            <rect x="58" y="58" width="360" height="400" rx="28" fill="#fbfaf6"/>
+            <text x="84" y="98" fill="#706978" font-family="DM Mono, ui-monospace, monospace" font-size="13" letter-spacing="1.6">ON-DEVICE RUNTIME</text>
+            <g fill="#282333">
+              <rect x="84" y="124" width="250" height="22" rx="6"/>
+              <rect x="84" y="214" width="280" height="22" rx="6"/>
+              <rect x="84" y="304" width="150" height="22" rx="6"/>
+            </g>
+            <rect x="84" y="168" width="230" height="26" rx="7" fill="#e2f18b"/>
+            <g fill="none" stroke="#282333" stroke-width="1.4">
+              <rect x="84" y="260" width="210" height="22" rx="6"/>
+              <rect x="84" y="348" width="250" height="22" rx="6"/>
+              <rect x="84" y="392" width="180" height="22" rx="6"/>
+            </g>
+            <text x="84" y="454" fill="#706978" font-family="DM Sans, Arial, sans-serif" font-size="13">Solid bars are resident. Outlines are waiting.</text>
+            <rect x="448" y="92" width="140" height="78" rx="16" fill="#e2f18b"/>
+            <text x="466" y="124" fill="#282333" font-family="DM Mono, ui-monospace, monospace" font-size="12" letter-spacing="1">WEIGHTS</text>
+            <text x="466" y="146" fill="#282333" font-family="DM Sans, Arial, sans-serif" font-size="13">on disk</text>
+            <path d="M448 168 C 400 190, 392 176, 314 181" fill="none" stroke="#282333" stroke-width="1.4" stroke-dasharray="4 5"/>
+            <circle cx="314" cy="181" r="5" fill="#282333"/>
+            <g>
+              <rect x="318" y="458" width="268" height="48" rx="24" fill="#ffffff"/>
+              <circle cx="344" cy="482" r="5" fill="#b7c94a"/>
+              <text x="360" y="487" fill="#282333" font-family="DM Sans, Arial, sans-serif" font-size="14">A weight, only when needed</text>
+            </g>
+          </svg>
+          <figcaption>Weights, loaded on demand. Concept illustration.</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-foot">
+        <p>On the device</p>
+        <p class="keywords"><span>LLM inference</span><span>Sensitivity</span><span>On-device memory</span><span>Smaller models</span></p>
+        <a class="scroll-cue" href="#work" aria-label="Scroll to work">↓</a>
       </div>
     </section>
 
-    <section class="wrap prose" aria-labelledby="bio-title">
-      <h2 id="bio-title">Hi, I'm Sandhya Rani 👋</h2>
-      <p>I'm an R&amp;D Machine Learning Engineer at Qualcomm and a Master's graduate from the Indian Institute of Technology Hyderabad (IIT Hyderabad), with a strong interest in Large Language Models (LLMs), efficient AI systems, and applied machine learning research.</p>
-      <p>My work focuses on LLM inference optimization, sensitivity analysis, and memory-efficient model execution. I developed a deferred weight-loading approach that loads model weights only when required during execution, contributing to a 90% reduction in peak RAM usage.</p>
-      <p>I'm passionate about building, training, fine-tuning, and optimizing machine learning models, and I actively follow emerging AI/ML research to explore new architectures, techniques, and practical applications.</p>
-      <p>I'm particularly interested in LLM evaluation, model efficiency, generative AI, and translating cutting-edge research into real-world AI systems.</p>
+    <section class="manifesto wrap" aria-label="A short statement">
+      <p class="eyebrow">The constraint that makes the model real</p>
+      <p>Fit the memory. Keep the task.<br>Then run <em>what’s next.</em></p>
     </section>
 
-    <section class="wrap" id="work">
-      <h2>Work Experience</h2>
-      <div class="jobs">
-        <article class="job open">
-          <button type="button" aria-expanded="true">
-            <span class="idx">01</span>
-            <span>
-              <strong>Machine learning engineer, Qualcomm R&amp;D</strong>
-              <em>Sept 2024 – now · India</em>
-            </span>
-          </button>
-          <div class="panel">
-            <ul>
-              <li>Contributions to Open Source
-                <ul>
-                  <li>Upstreamed Mistral support in Microsoft Olive-Recipes and conducted sensitivity analysis for QAIRT, enabling optimized AI model deployment and improved inference performance on Snapdragon NPUs. <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">View Contribution ↗</a></li>
-                  <li>Implemented Gamma SFixed16 support in the Onnxruntime-qnn, extending support for quantized model inference on Qualcomm Snapdragon NPUs. <a href="https://github.com/onnxruntime/onnxruntime-qnn/commit/c479557329c9a756e40d94db22a7ea0711b290ed">View Contribution ↗</a></li>
-                  <li>Developed model configurations and inference optimization workflows for Intel-BERT and Google-BERT in Microsoft Olive (now Olive-Recipes), enabling efficient model evaluation and improving inference performance compared to QAIRT.</li>
-                </ul>
-              </li>
-              <li>Implemented deferred weight loading, so model weights are loaded only when needed instead of loading the full model into RAM. Converted model tensors on demand, which reduced the number of weights and intermediate buffers kept in memory at the same time. Combined deferred loading with model compression, reducing peak RAM by 90% and improving inference throughput.</li>
-              <li>Built custom operators in DirectML to improve ML inference performance on ARM-based Windows on Snapdragon (WoS) devices.</li>
-            </ul>
+    <section class="block-section wrap" id="work">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 / Four pieces of work</p>
+          <h2>The work, <em>at a glance.</em></h2>
+        </div>
+        <p class="section-note">Start with the result. Open a card for the longer version and the links.</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card tone-purple">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <text x="8" y="18" fill="#706978" font-family="DM Mono, monospace" font-size="10" letter-spacing="1">EAGER</text>
+              <rect x="8" y="28" width="110" height="10" rx="3" fill="#282333"/>
+              <rect x="8" y="44" width="110" height="10" rx="3" fill="#282333"/>
+              <rect x="8" y="60" width="110" height="10" rx="3" fill="#282333"/>
+              <rect x="8" y="76" width="110" height="10" rx="3" fill="#282333"/>
+              <text x="150" y="18" fill="#706978" font-family="DM Mono, monospace" font-size="10" letter-spacing="1">DEFERRED</text>
+              <rect x="150" y="28" width="28" height="10" rx="3" fill="#282333"/>
+              <rect x="150" y="44" width="110" height="10" rx="3" fill="none" stroke="#282333"/>
+              <rect x="150" y="60" width="110" height="10" rx="3" fill="none" stroke="#282333"/>
+              <rect x="150" y="76" width="110" height="10" rx="3" fill="none" stroke="#282333"/>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>Load it only when you need it</h3>
+            <p>Weights come in for the step that needs them, instead of the whole model sitting in RAM.</p>
+            <p class="stat"><strong>90%</strong><span>less peak RAM</span></p>
+            <p class="stat-note">Deferred loading, together with compression, on the Qualcomm path.</p>
+            <p class="venue">Qualcomm R&amp;D · Sept 2024 – now</p>
+            <button class="dig" type="button" data-open="dlg-ram">Read the work <span aria-hidden="true">↗</span></button>
           </div>
         </article>
 
-        <article class="job">
-          <button type="button" aria-expanded="false">
-            <span class="idx">02</span>
-            <span>
-              <strong>Generative AI intern, Primera Medical Technologies</strong>
-              <em>May 2024 – July 2024</em>
-            </span>
-          </button>
-          <div class="panel">
-            <ul>
-              <li>Developed a RAG-based insurance accelerator automating claim approvals and denials using Azure OpenAI and Sentence Transformers.</li>
-              <li>Improved system accuracy by implementing a sliding window technique with LlamaIndex.</li>
-              <li>Integrated with Azure AI for data management and deployed via FastAPI with a Streamlit interface.</li>
-            </ul>
+        <article class="work-card tone-lime">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="96" y="46" width="88" height="36" rx="8" fill="#282333"/>
+              <text x="140" y="69" text-anchor="middle" fill="#f5f3ed" font-family="DM Sans, Arial" font-size="12">Runtime</text>
+              <rect x="16" y="16" width="78" height="28" rx="8" fill="#fff" stroke="#282333"/>
+              <text x="55" y="35" text-anchor="middle" fill="#282333" font-size="11" font-family="DM Sans, Arial">Olive</text>
+              <rect x="186" y="16" width="78" height="28" rx="8" fill="#fff" stroke="#282333"/>
+              <text x="225" y="35" text-anchor="middle" fill="#282333" font-size="11" font-family="DM Sans, Arial">ORT QNN</text>
+              <rect x="102" y="96" width="78" height="28" rx="8" fill="#fff" stroke="#282333"/>
+              <text x="141" y="115" text-anchor="middle" fill="#282333" font-size="11" font-family="DM Sans, Arial">BERT</text>
+              <path d="M70 44 L120 52 M210 44 L168 52 M141 96 L141 82" stroke="#282333" fill="none"/>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>Upstream, where the runtime is</h3>
+            <p>Mistral in Olive-Recipes, Gamma SFixed16 in ONNX Runtime QNN, and BERT workflows aimed at QAIRT.</p>
+            <p class="stat"><strong>3</strong><span>upstream contributions</span></p>
+            <p class="stat-note">Two of them are public commits. The third is the BERT workflow.</p>
+            <p class="venue">Qualcomm R&amp;D · open source</p>
+            <button class="dig" type="button" data-open="dlg-oss">Read the work <span aria-hidden="true">↗</span></button>
           </div>
         </article>
 
-        <article class="job">
-          <button type="button" aria-expanded="false">
-            <span class="idx">03</span>
-            <span>
-              <strong>Data Science intern, Hopnob Enterprises</strong>
-              <em>May 2023 – June 2023 · Remote</em>
-            </span>
-          </button>
-          <div class="panel">
-            <ul>
-              <li>Utilized NLP methods to analyze user-generated content for enhanced product understanding.</li>
-              <li>Collaborated with cross-functional teams to integrate NLP features for improved product categorization.</li>
-            </ul>
+        <article class="work-card tone-peach">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="18" y="46" width="70" height="36" rx="8" fill="#fff" stroke="#282333"/>
+              <rect x="106" y="46" width="70" height="36" rx="8" fill="#fff" stroke="#282333"/>
+              <rect x="194" y="46" width="70" height="36" rx="8" fill="#282333"/>
+              <text x="53" y="68" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Query</text>
+              <text x="141" y="68" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Passage</text>
+              <text x="229" y="68" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#f5f3ed">Answer</text>
+              <path d="M88 64 H106 M176 64 H194" stroke="#282333" fill="none"/>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>Claims, with the passage attached</h3>
+            <p>A retrieval pipeline for insurance approvals and denials, with the source passage kept in view.</p>
+            <p class="phrase">Grounded.</p>
+            <p class="stat-note">Azure OpenAI, sentence embeddings, and a sliding window.</p>
+            <p class="venue">Primera Medical Technologies · May – July 2024</p>
+            <button class="dig" type="button" data-open="dlg-primera">Read the work <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+
+        <article class="work-card tone-ink">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130">
+              <rect x="24" y="28" width="180" height="8" rx="4" fill="#f5f3ed" opacity=".85"/>
+              <rect x="24" y="48" width="150" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
+              <rect x="24" y="68" width="200" height="8" rx="4" fill="#e2f18b"/>
+              <rect x="24" y="88" width="120" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>What the reviews were saying</h3>
+            <p>NLP on user-generated content, so product categories followed the language people actually used.</p>
+            <p class="phrase">In the text.</p>
+            <p class="stat-note">A short remote internship, with the product team.</p>
+            <p class="venue">Hopnob Enterprises · May – June 2023</p>
+            <button class="dig" type="button" data-open="dlg-hopnob">Read the work <span aria-hidden="true">↗</span></button>
           </div>
         </article>
       </div>
+      <p class="footnote">The 90% figure is the peak-RAM result from the Qualcomm work. Drawings on the cards are explanatory. They are not traces from a profiler.</p>
     </section>
 
-    <section class="wrap" id="projects">
-      <h2>Projects</h2>
-      <p class="lede">Things I built outside the day job. Open a card for the longer version. The filters only hide cards. They do not change the work.</p>
+    <section class="block-section wrap" id="projects">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">02 / Selected projects</p>
+          <h2>Built in <em>the open.</em></h2>
+        </div>
+        <p class="section-note">Things I built outside the day job. Filters only hide cards. They do not change the work.</p>
+      </div>
+
       <div class="filters" role="toolbar" aria-label="Filter projects">
         <button type="button" class="on" data-filter="all">All</button>
         <button type="button" data-filter="language">Language</button>
         <button type="button" data-filter="vision">Vision</button>
         <button type="button" data-filter="deploy">Smaller models</button>
       </div>
-      <div class="grid">
-        <article class="card" data-tags="language deploy">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Language</span>
-            <strong>Gemma, tuned and then talked to</strong>
-            <span class="sub">Optimizing Gemma-7B with LoRA Fine-Tuning</span>
-            <em>2025</em>
-          </button>
-          <div class="panel">
-            <p>Gemma 2B, with LoRA on the No Robots conversations, and a Streamlit chat in front of the adapter. The training run is a Colab notebook on a GPU. I held 50 conversations out after a fixed shuffle so the eval is not the same text the adapter just memorised.</p>
-            <p><a href="https://github.com/sandhyaiit/Gemma-LoRA">Repository</a></p>
-          </div>
-        </article>
 
-        <article class="card" data-tags="deploy">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Smaller models</span>
-            <strong>Battery health, then packed to int8</strong>
-            <span class="sub">Quantization of LSTM-GANs: A Novel Fusion-Based Approach for SOH Estimation</span>
-            <em>2024</em>
-          </button>
-          <div class="panel">
-            <p>State of health on the Oxford cells, defined from each cell’s own first discharge rather than the nameplate. A plain LSTM-GAN and a bidirectional LSTM with a WGAN both invent extra curves. The estimator is then packed from float32 to int8, once with post-training quantization and once with quantization-aware training. On the held-out cell the float bidirectional model is the best of the saved runs. The int8 copy is smaller. One of the quantized runs got worse, and the write-up says so.</p>
-            <p><a href="https://github.com/sandhyaiit/LSTM-GAN-SOH">Repository</a></p>
-          </div>
+      <div class="project-grid">
+        <article class="project tone-purple" data-tags="language deploy">
+          <p class="card-kicker"><span>01 / Language</span><span>2025</span></p>
+          <h3>Gemma, tuned and then talked to</h3>
+          <p>LoRA on Gemma, then a Streamlit chat in front of the adapter. Fifty conversations held out after a fixed shuffle.</p>
+          <p class="phrase">LoRA.</p>
+          <button class="dig" type="button" data-open="dlg-gemma">Read the project <span aria-hidden="true">↗</span></button>
         </article>
-
-        <article class="card" data-tags="language deploy">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Language</span>
-            <strong>A tiny BERT that still passes</strong>
-            <span class="sub">Task-specific knowledge Distillation for BERT using Transformers</span>
-            <em>2023</em>
-          </button>
-          <div class="panel">
-            <p>BERT-base distilled into BERT-tiny in one step, task first. The student reached 83.4% accuracy with 96% fewer parameters. The question I cared about was how much of the teacher you can throw away before the task notices.</p>
-            <p><a href="https://github.com/sandhyaiit/BERT-Distillation">Repository</a></p>
-          </div>
+        <article class="project tone-lime" data-tags="deploy">
+          <p class="card-kicker"><span>02 / Smaller models</span><span>2024</span></p>
+          <h3>Battery health, then packed to int8</h3>
+          <p>State of health on the Oxford cells. A float model, then the same estimator packed from float32 to int8.</p>
+          <p class="stat"><strong>int8</strong><span>from float32</span></p>
+          <button class="dig" type="button" data-open="dlg-soh">Read the project <span aria-hidden="true">↗</span></button>
         </article>
-
-        <article class="card" data-tags="vision">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Vision</span>
-            <strong>The same crack, three countries</strong>
-            <span class="sub">Transfer Learning for Road Damage Detection Across Diverse Geographies</span>
-            <em>2023</em>
-          </button>
-          <div class="panel">
-            <p>Road damage does not look the same in Japan, India, and the Czech Republic. The set is 26,620 smartphone photos, following Arya et al. I fine-tuned SSD MobileNet, Faster R-CNN, and YOLOv3. SSD MobileNet was the model I kept for the pipeline.</p>
-            <p><a href="https://github.com/sandhyaiit/Road-Damage-Detection">Repository</a></p>
-          </div>
+        <article class="project tone-peach" data-tags="language deploy">
+          <p class="card-kicker"><span>03 / Language</span><span>2023</span></p>
+          <h3>A tiny BERT that still passes</h3>
+          <p>BERT-base distilled into BERT-tiny in one step, task first. The question was how much of the teacher you can throw away.</p>
+          <p class="stat"><strong>83.4%</strong><span>accuracy, 96% fewer parameters</span></p>
+          <button class="dig" type="button" data-open="dlg-bert">Read the project <span aria-hidden="true">↗</span></button>
         </article>
-
-        <article class="card" data-tags="language">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Language</span>
-            <strong>Names that change when the domain changes</strong>
-            <span class="sub">Cross-Domain Named Entity Recognition using MTL &amp; MoEE</span>
-            <em>2023</em>
-          </button>
-          <div class="panel">
-            <p>A BiLSTM-CRF for a target domain that does not have enough labeled text of its own. Multi-task learning shares what transfers. A mixture of entity experts is there so a person tag and a drug tag do not have to share one stubborn representation.</p>
-            <p><a href="https://github.com/sandhyaiit/Cross-Domain-NER">Repository</a></p>
-          </div>
+        <article class="project tone-slate" data-tags="vision">
+          <p class="card-kicker"><span>04 / Vision</span><span>2023</span></p>
+          <h3>The same crack, three countries</h3>
+          <p>Road damage does not look the same in Japan, India, and the Czech Republic. SSD MobileNet was the model I kept.</p>
+          <p class="stat"><strong>26,620</strong><span>smartphone photos</span></p>
+          <button class="dig" type="button" data-open="dlg-road">Read the project <span aria-hidden="true">↗</span></button>
         </article>
-
-        <article class="card" data-tags="vision">
-          <button type="button" aria-expanded="false">
-            <span class="tag">Vision</span>
-            <strong>A dark photo, read at several depths</strong>
-            <span class="sub">Low-Light Image Enhancement</span>
-            <em>2022</em>
-          </button>
-          <div class="panel">
-            <p>Low light is not one problem. Brightness, contrast, noise, and the halos people add while fixing them all arrive together. MBLLEN takes features from several depths of the same frame, repairs each branch, and merges them into one image.</p>
-            <p><a href="https://github.com/sandhyaiit/Low-Light-Enhancement">Repository</a></p>
-          </div>
+        <article class="project tone-purple" data-tags="language">
+          <p class="card-kicker"><span>05 / Language</span><span>2023</span></p>
+          <h3>Names that change with the domain</h3>
+          <p>A BiLSTM-CRF for a target domain that does not have enough labeled text of its own.</p>
+          <p class="phrase">Shared, then split.</p>
+          <button class="dig" type="button" data-open="dlg-ner">Read the project <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="project tone-peach" data-tags="vision">
+          <p class="card-kicker"><span>06 / Vision</span><span>2022</span></p>
+          <h3>A dark photo, read at several depths</h3>
+          <p>Brightness, contrast, noise, and the halos people add while fixing them. MBLLEN repairs each branch, then merges.</p>
+          <p class="phrase">Several depths.</p>
+          <button class="dig" type="button" data-open="dlg-light">Read the project <span aria-hidden="true">↗</span></button>
         </article>
       </div>
 
       <button type="button" class="more" aria-expanded="false">Earlier repositories</button>
       <ul class="earlier" hidden>
-        <li><a href="https://github.com/sandhyaiit/facial-emotion-recognition">Faces, and the expression on them</a></li>
-        <li><a href="https://github.com/sandhyaiit/human-activity-recognition">What a phone’s sensors say you are doing</a></li>
-        <li><a href="https://github.com/sandhyaiit/Movie-Recommendation">A small movie recommender behind Flask</a></li>
-        <li><a href="https://github.com/sandhyaiit/credit-card-fraud-detection">Fraud, as a rare class</a></li>
-        <li><a href="https://github.com/sandhyaiit/Customer-Churn-using-ANN">Who is about to leave</a></li>
+        <li><a href="https://github.com/sandhyaiit/facial-emotion-recognition">Faces, and the expression on them <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/sandhyaiit/human-activity-recognition">What a phone’s sensors say you are doing <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/sandhyaiit/Movie-Recommendation">A small movie recommender behind Flask <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/sandhyaiit/credit-card-fraud-detection">Fraud, as a rare class <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/sandhyaiit/Customer-Churn-using-ANN">Who is about to leave <span aria-hidden="true">↗</span></a></li>
       </ul>
     </section>
 
-    <section class="wrap" id="skills">
-      <h2>What I use</h2>
-      <ul class="chips">
-        <li>Python</li>
-        <li>C</li>
-        <li>C++</li>
-        <li>NumPy</li>
-        <li>Pandas</li>
-        <li>Keras</li>
-        <li>Flask</li>
-        <li>LangChain</li>
-        <li>CrewAI</li>
-        <li>Semantic Kernel</li>
-        <li>LlamaIndex</li>
-        <li>ChromaDB</li>
-        <li>Weaviate</li>
-        <li>FAISS</li>
-        <li>Hugging Face Transformers</li>
-        <li>OpenAI API</li>
-        <li>Azure OpenAI</li>
-        <li>Ollama</li>
-      </ul>
-    </section>
-
-    <section class="wrap speaker" id="speaker">
-      <h2>Speaker</h2>
-      <div class="speaker-col">
-        <p class="kicker">June 2025 · PVPSIT</p>
+    <section class="block-section wrap" id="speaking">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">03 / In the room</p>
+          <h2>Out of the notes. <em>Into the room.</em></h2>
+        </div>
+        <p class="section-note">One faculty session so far. The hour stayed on a single failure mode.</p>
+      </div>
+      <article class="talk">
+        <p class="eyebrow">June 2025 · PVPSIT</p>
         <h3>The sentence the window cut in half</h3>
-        <p>A faculty development session on retrieval-augmented generation. The hour stayed on one failure: the model answers from a passage you retrieved, and that passage stops one sentence before the fact that decides the question. We walked through chunking, what a sliding window keeps, and how to tell a grounded answer from a fluent one.</p>
+        <p>A faculty development session on retrieval-augmented generation. The model answers from a passage you retrieved, and that passage stops one sentence before the fact that decides the question. We walked through chunking, what a sliding window keeps, and how to tell a grounded answer from a fluent one.</p>
+      </article>
+    </section>
+
+    <section class="block-section wrap" id="lab">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">04 / A small instrument</p>
+          <h2>Don’t just read. <em>Pull a lever.</em></h2>
+        </div>
+        <p class="section-note">An illustration of deferred weight loading. The slider is not a replay of the Qualcomm measurement.</p>
+      </div>
+      <div class="lab-panel">
+        <div>
+          <h3>How much of the model stays in RAM</h3>
+          <p>Eager loading keeps every weight resident. Deferred loading leaves weights out until a step asks for them. Move the lever to see the resident set shrink. The right-hand end is the direction of the reported result: about 90% less peak RAM.</p>
+          <label class="lever" for="defer">Share of weights left waiting <output id="defer-out" for="defer">90%</output></label>
+          <input id="defer" type="range" min="0" max="100" value="90" aria-describedby="ram-note">
+          <p id="ram-note" class="ram-note" aria-live="polite"></p>
+        </div>
+        <div class="meter" aria-hidden="true">
+          <p class="eyebrow">Resident weights</p>
+          <div class="blocks" id="blocks"></div>
+          <p class="meter-caption" id="meter-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block-section wrap" id="now">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">05 / On the bench</p>
+          <h2>What I’m <em>thinking about.</em></h2>
+        </div>
+        <p class="section-note">Interests I keep coming back to. These are directions, not papers.</p>
+      </div>
+      <div class="now-grid">
+        <article class="idea">
+          <p class="card-kicker"><span>01</span></p>
+          <h3>Evaluation that notices a bad answer</h3>
+          <p>A fluent reply can still be the wrong one. I care about the difference between an answer that is grounded and an answer that only sounds finished. The PVPSIT session was an hour on that failure.</p>
+        </article>
+        <article class="idea">
+          <p class="card-kicker"><span>02</span></p>
+          <h3>Memory as part of the design</h3>
+          <p>When weights load, which tensors stay resident, and how compression changes the peak. A model that does not fit never gets to be useful, however good the benchmark looks on a server.</p>
+        </article>
+        <article class="idea">
+          <p class="card-kicker"><span>03</span></p>
+          <h3>Generative models that still fit</h3>
+          <p>Fine-tuning and generation interest me when the result can run. LoRA, distillation, and int8 are different ways of asking the same question: what can you remove before the task notices?</p>
+        </article>
+      </div>
+      <h3 class="tools-title">What I use</h3>
+      <ul class="chips">
+        <li>Python</li><li>C</li><li>C++</li><li>NumPy</li><li>Pandas</li><li>Keras</li><li>Flask</li>
+        <li>LangChain</li><li>CrewAI</li><li>Semantic Kernel</li><li>LlamaIndex</li>
+        <li>ChromaDB</li><li>Weaviate</li><li>FAISS</li><li>Hugging Face Transformers</li>
+        <li>OpenAI API</li><li>Azure OpenAI</li><li>Ollama</li>
+      </ul>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <img class="portrait-lg" src="images/photo.jpg" width="420" height="520" alt="Sandhya Rani">
+          <p class="eyebrow">06 / The person at the keyboard</p>
+          <h2>On-device models. Smaller memory. <em>Same task.</em></h2>
+          <p class="sig">Sandhya <span aria-hidden="true">✳</span></p>
+        </div>
+        <div class="about-copy">
+          <p>I’m an R&amp;D Machine Learning Engineer at Qualcomm and a Master’s graduate from the Indian Institute of Technology Hyderabad, with a strong interest in large language models, efficient AI systems, and applied machine learning.</p>
+          <p>My work focuses on LLM inference optimization, sensitivity analysis, and memory-efficient model execution. I developed a deferred weight-loading approach that loads model weights only when a step needs them, contributing to a 90% reduction in peak RAM.</p>
+          <p>Alongside that, I upstreamed model support in Microsoft Olive-Recipes and ONNX Runtime QNN, and built custom operators in DirectML for ARM-based Windows on Snapdragon devices.</p>
+          <figure class="quote">
+            <figcaption>A line from the work</figcaption>
+            <p id="line">Load the weight when the step needs it. The rest of the model can wait.</p>
+            <button type="button" id="next-line">Another line <span aria-hidden="true">↻</span></button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block-section wrap" id="short">
+      <p class="eyebrow">07 / The short version</p>
+      <h2>A little less bio. A little more <em>point of view.</em></h2>
+      <p class="section-lead">For introductions, collaborations, and conversations about models that have to run on a real device.</p>
+      <div class="short-grid">
+        <div>
+          <p class="eyebrow">The two-sentence bio</p>
+          <p id="short-bio">S Sandhya Rani is an R&amp;D Machine Learning Engineer at Qualcomm and a Master’s graduate of the Indian Institute of Technology Hyderabad. She works on large language model inference, sensitivity analysis, and memory-efficient execution, including a deferred weight-loading approach that reduced peak RAM by 90%.</p>
+          <div class="press-actions">
+            <button type="button" id="copy-bio" class="btn-line">Copy short bio <span aria-hidden="true">↗</span></button>
+            <button type="button" id="download-bio" class="btn-line">Download bio <span aria-hidden="true">↓</span></button>
+          </div>
+          <nav class="social" aria-label="Contact">
+            <a href="mailto:sranisandhya@gmail.com">Email <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/sandhyaiit">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/sandhya-rani-191100207">LinkedIn <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+        <div class="question">
+          <p class="eyebrow">One question worth asking</p>
+          <h3>What has to be true before a large model runs on the device?</h3>
+          <p>It has to fit in the memory the device has, and it still has to do the task. That means when weights load, how the model responds to compression, and whether the smaller version still answers well.</p>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="wrap">
-    <p>Sandhya Rani · <a href="https://github.com/sandhyaiit">GitHub</a></p>
+  <footer class="wrap site-footer">
+    <a class="brand" href="#top" aria-label="Sandhya Rani home">
+      <img src="images/photo.jpg" width="84" height="84" alt="">
+      <span class="brand-text">
+        <strong>S Sandhya Rani</strong>
+        <small>Hyderabad · Qualcomm · IIT Hyderabad</small>
+      </span>
+    </a>
+    <p>Sandhya Rani · Models that fit the device.<br><span>Personal site. Views are my own.</span></p>
+    <nav class="social" aria-label="Social profiles">
+      <a href="mailto:sranisandhya@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/sandhyaiit">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/sandhya-rani-191100207">LinkedIn <span aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="footer-links">
+      <button type="button" data-open="dlg-sources">Sources &amp; notes <span aria-hidden="true">↗</span></button>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
   </footer>
 
+  <dialog id="dlg-ram" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Qualcomm R&amp;D · Sept 2024 – now · India</p>
+    <h2>Load it only when you need it</h2>
+    <p>Machine learning engineer. The work is inference on device: what has to be in memory, and what can wait.</p>
+    <ul>
+      <li>Implemented deferred weight loading, so model weights are loaded only when needed instead of loading the full model into RAM. Converted model tensors on demand, which reduced the number of weights and intermediate buffers kept in memory at the same time.</li>
+      <li>Combined deferred loading with model compression, reducing peak RAM by 90% and improving inference throughput.</li>
+      <li>Built custom operators in DirectML to improve ML inference performance on ARM-based Windows on Snapdragon devices.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-oss" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Qualcomm R&amp;D · open source</p>
+    <h2>Upstream, where the runtime is</h2>
+    <ul>
+      <li>Upstreamed Mistral support in Microsoft Olive-Recipes and conducted sensitivity analysis for QAIRT, enabling optimized AI model deployment and improved inference performance on Snapdragon NPUs. <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">View the commit ↗</a></li>
+      <li>Implemented Gamma SFixed16 support in ONNX Runtime QNN, extending support for quantized model inference on Qualcomm Snapdragon NPUs. <a href="https://github.com/onnxruntime/onnxruntime-qnn/commit/c479557329c9a756e40d94db22a7ea0711b290ed">View the commit ↗</a></li>
+      <li>Developed model configurations and inference optimization workflows for Intel-BERT and Google-BERT in Microsoft Olive (now Olive-Recipes), enabling efficient model evaluation and improving inference performance compared to QAIRT.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-primera" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Generative AI intern · Primera Medical Technologies · May – July 2024</p>
+    <h2>Claims, with the passage attached</h2>
+    <ul>
+      <li>Developed a RAG-based insurance accelerator automating claim approvals and denials using Azure OpenAI and Sentence Transformers.</li>
+      <li>Improved system accuracy by implementing a sliding window technique with LlamaIndex.</li>
+      <li>Integrated with Azure AI for data management and deployed via FastAPI with a Streamlit interface.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-hopnob" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Data science intern · Hopnob Enterprises · May – June 2023 · Remote</p>
+    <h2>What the reviews were saying</h2>
+    <ul>
+      <li>Utilized NLP methods to analyze user-generated content for enhanced product understanding.</li>
+      <li>Collaborated with cross-functional teams to integrate NLP features for improved product categorization.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-gemma" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2025 · Optimizing Gemma with LoRA fine-tuning</p>
+    <h2>Gemma, tuned and then talked to</h2>
+    <p>Gemma 2B, with LoRA on the No Robots conversations, and a Streamlit chat in front of the adapter. The training run is a Colab notebook on a GPU. I held 50 conversations out after a fixed shuffle so the eval is not the same text the adapter just memorised.</p>
+    <p><a href="https://github.com/sandhyaiit/Gemma-LoRA">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-soh" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2024 · Quantization of LSTM-GANs for state of health</p>
+    <h2>Battery health, then packed to int8</h2>
+    <p>State of health on the Oxford cells, defined from each cell’s own first discharge rather than the nameplate. A plain LSTM-GAN and a bidirectional LSTM with a WGAN both invent extra curves. The estimator is then packed from float32 to int8, once with post-training quantization and once with quantization-aware training. On the held-out cell the float bidirectional model is the best of the saved runs. The int8 copy is smaller. One of the quantized runs got worse, and the write-up says so.</p>
+    <p><a href="https://github.com/sandhyaiit/LSTM-GAN-SOH">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-bert" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2023 · Task-specific knowledge distillation for BERT</p>
+    <h2>A tiny BERT that still passes</h2>
+    <p>BERT-base distilled into BERT-tiny in one step, task first. The student reached 83.4% accuracy with 96% fewer parameters. The question I cared about was how much of the teacher you can throw away before the task notices.</p>
+    <p><a href="https://github.com/sandhyaiit/BERT-Distillation">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-road" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2023 · Transfer learning for road damage detection</p>
+    <h2>The same crack, three countries</h2>
+    <p>Road damage does not look the same in Japan, India, and the Czech Republic. The set is 26,620 smartphone photos, following Arya et al. I fine-tuned SSD MobileNet, Faster R-CNN, and YOLOv3. SSD MobileNet was the model I kept for the pipeline.</p>
+    <p><a href="https://github.com/sandhyaiit/Road-Damage-Detection">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-ner" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2023 · Cross-domain named entity recognition</p>
+    <h2>Names that change with the domain</h2>
+    <p>A BiLSTM-CRF for a target domain that does not have enough labeled text of its own. Multi-task learning shares what transfers. A mixture of entity experts is there so a person tag and a drug tag do not have to share one stubborn representation.</p>
+    <p><a href="https://github.com/sandhyaiit/Cross-Domain-NER">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-light" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">2022 · Low-light image enhancement</p>
+    <h2>A dark photo, read at several depths</h2>
+    <p>Low light is not one problem. Brightness, contrast, noise, and the halos people add while fixing them all arrive together. MBLLEN takes features from several depths of the same frame, repairs each branch, and merges them into one image.</p>
+    <p><a href="https://github.com/sandhyaiit/Low-Light-Enhancement">Repository ↗</a></p>
+  </dialog>
+
+  <dialog id="dlg-sources" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Where the claims come from</p>
+    <h2>Sources &amp; notes</h2>
+    <ul class="source-list">
+      <li>
+        <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">Mistral support in Olive-Recipes ↗</a>
+        <p>Public commit from the Qualcomm open-source work.</p>
+      </li>
+      <li>
+        <a href="https://github.com/onnxruntime/onnxruntime-qnn/commit/c479557329c9a756e40d94db22a7ea0711b290ed">Gamma SFixed16 in ONNX Runtime QNN ↗</a>
+        <p>Public commit from the Qualcomm open-source work.</p>
+      </li>
+      <li>
+        <p>The 90% peak-RAM figure, the DirectML operators, the Primera internship, and the Hopnob internship are described from Sandhya’s own account of that work. They are not independently reproduced on this page.</p>
+      </li>
+      <li>
+        <p>Project write-ups link to the GitHub repositories. The lab slider shows the idea of deferred loading. It does not replay the Qualcomm measurement. The hero drawing is an original concept illustration.</p>
+      </li>
+    </ul>
+  </dialog>
+
   <script>
-    document.querySelectorAll(".job > button, .card > button").forEach(function (button) {
-      button.addEventListener("click", function () {
-        var box = button.parentElement;
-        var open = box.classList.toggle("open");
-        button.setAttribute("aria-expanded", open ? "true" : "false");
+    (function () {
+      var menu = document.querySelector(".menu-btn");
+      var nav = document.getElementById("nav");
+      menu.addEventListener("click", function () {
+        var open = nav.classList.toggle("open");
+        menu.setAttribute("aria-expanded", open ? "true" : "false");
+        menu.textContent = open ? "Close" : "Menu";
       });
-    });
-
-    var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
-    document.querySelectorAll(".filters button").forEach(function (button) {
-      button.addEventListener("click", function () {
-        document.querySelectorAll(".filters button").forEach(function (other) {
-          other.classList.toggle("on", other === button);
-        });
-        var filter = button.getAttribute("data-filter");
-        cards.forEach(function (card) {
-          var show = filter === "all" || card.getAttribute("data-tags").split(" ").indexOf(filter) !== -1;
-          card.hidden = !show;
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          nav.classList.remove("open");
+          menu.setAttribute("aria-expanded", "false");
+          menu.textContent = "Menu";
         });
       });
-    });
 
-    var more = document.querySelector(".more");
-    var earlier = document.querySelector(".earlier");
-    more.addEventListener("click", function () {
-      var open = earlier.hidden;
-      earlier.hidden = !open;
-      more.setAttribute("aria-expanded", open ? "true" : "false");
-      more.textContent = open ? "Hide earlier repositories" : "Earlier repositories";
-    });
+      document.querySelectorAll("[data-open]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var dialog = document.getElementById(button.getAttribute("data-open"));
+          if (dialog && dialog.showModal) dialog.showModal();
+        });
+      });
+      document.querySelectorAll("dialog").forEach(function (dialog) {
+        dialog.addEventListener("click", function (event) {
+          if (event.target === dialog) dialog.close();
+        });
+        var closer = dialog.querySelector("[data-close]");
+        if (closer) closer.addEventListener("click", function () { dialog.close(); });
+      });
+
+      var cards = Array.prototype.slice.call(document.querySelectorAll(".project"));
+      document.querySelectorAll(".filters button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          document.querySelectorAll(".filters button").forEach(function (other) {
+            other.classList.toggle("on", other === button);
+          });
+          var filter = button.getAttribute("data-filter");
+          cards.forEach(function (card) {
+            var show = filter === "all" || card.getAttribute("data-tags").split(" ").indexOf(filter) !== -1;
+            card.hidden = !show;
+          });
+        });
+      });
+
+      var more = document.querySelector(".more");
+      var earlier = document.querySelector(".earlier");
+      more.addEventListener("click", function () {
+        var open = earlier.hidden;
+        earlier.hidden = !open;
+        more.setAttribute("aria-expanded", open ? "true" : "false");
+        more.textContent = open ? "Hide earlier repositories" : "Earlier repositories";
+      });
+
+      var range = document.getElementById("defer");
+      var out = document.getElementById("defer-out");
+      var note = document.getElementById("ram-note");
+      var caption = document.getElementById("meter-caption");
+      var blocks = document.getElementById("blocks");
+      for (var i = 0; i < 10; i++) {
+        var block = document.createElement("span");
+        blocks.appendChild(block);
+      }
+      function renderRam() {
+        var waiting = Number(range.value);
+        var resident = 100 - waiting;
+        var filled = Math.round(resident / 10);
+        out.textContent = waiting + "%";
+        Array.prototype.forEach.call(blocks.children, function (block, index) {
+          block.classList.toggle("on", index < filled);
+        });
+        caption.textContent = resident + "% resident";
+        if (waiting === 0) {
+          note.textContent = "Nothing is waiting. The whole model is resident, so peak RAM is the full load.";
+        } else if (waiting >= 90) {
+          note.textContent = "Most weights stay out until a step needs them. The measured Qualcomm run reported about a 90% drop in peak RAM. This slider only illustrates that direction.";
+        } else {
+          note.textContent = "About " + resident + "% of the eager-load footprint stays resident. The rest waits until a step asks for it. Illustrative, not a measurement.";
+        }
+      }
+      range.addEventListener("input", renderRam);
+      renderRam();
+
+      var lines = [
+        "Load the weight when the step needs it. The rest of the model can wait.",
+        "A smaller model only counts if it still does the task.",
+        "If the retrieved passage stops one sentence early, a fluent answer is still the wrong one."
+      ];
+      var lineIndex = 0;
+      var lineEl = document.getElementById("line");
+      document.getElementById("next-line").addEventListener("click", function () {
+        lineIndex = (lineIndex + 1) % lines.length;
+        lineEl.textContent = lines[lineIndex];
+      });
+
+      var bio = document.getElementById("short-bio").textContent.replace(/\s+/g, " ").trim();
+      var copyBtn = document.getElementById("copy-bio");
+      copyBtn.addEventListener("click", function () {
+        function done() {
+          copyBtn.firstChild.textContent = "Copied ";
+          setTimeout(function () { copyBtn.firstChild.textContent = "Copy short bio "; }, 1600);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(bio).then(done).catch(function () {});
+        }
+      });
+      document.getElementById("download-bio").addEventListener("click", function () {
+        var blob = new Blob([bio + "\n"], { type: "text/plain" });
+        var url = URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = "sandhya-rani-bio.txt";
+        link.click();
+        URL.revokeObjectURL(url);
+      });
+    })();
   </script>
 </body>
 </html>
