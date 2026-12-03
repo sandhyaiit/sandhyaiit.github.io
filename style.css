@@ -331,9 +331,10 @@ h3 {
 
 .keywords {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
   gap: 0.35rem 1.1rem;
+  padding-left: 1.4rem;
 }
 
 .keywords span:not(:last-child)::after {
