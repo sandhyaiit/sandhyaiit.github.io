@@ -611,7 +611,7 @@ input[type="range"] {
   padding: 0;
 }
 
-.chips li {
+.chips > li {
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -621,7 +621,37 @@ input[type="range"] {
   transition: transform 0.18s ease;
 }
 
-.chips li:hover { transform: translateY(-3px); }
+.chips > li:hover { transform: translateY(-3px); }
+
+.python-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.python-card > span { font-weight: 600; }
+
+.python-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.python-card li {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.22rem 0.5rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 420px) {
+  .python-card { grid-column: auto; }
+}
 
 .about {
   background: #e9e3f1;
