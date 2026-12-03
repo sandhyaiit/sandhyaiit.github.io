@@ -565,8 +565,12 @@ input[type="range"] {
 .idea {
   background: #fff;
   border: 1px solid var(--line);
-  padding: 1.05rem 1rem 1.15rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
 }
+
+.idea-body { padding: 0.9rem 1rem 1.1rem; }
 
 .tools-title {
   margin: 1.8rem 0 0.7rem;
