@@ -16,7 +16,7 @@
       <img src="images/photo.jpg?v=4" width="84" height="84" alt="">
       <span class="brand-text">
         <strong>S Sandhya Rani</strong>
-        <small>R&amp;D Machine Learning Engineer at Qualcomm · Master's, IIT Hyderabad · Speaker</small>
+        <small>R&amp;D Machine Learning Engineer at Qualcomm · Master's, IIT Hyderabad</small>
         <small class="mission">Making large models fit the device they have to run on.</small>
       </span>
     </a>
@@ -24,7 +24,6 @@
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a href="#speaking">Speaking</a>
-      <a href="#lab">Lab</a>
       <a href="#now">Now</a>
       <a href="#about">About</a>
     </nav>
@@ -346,34 +345,10 @@
       </article>
     </section>
 
-    <section class="block-section wrap" id="lab">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">04 / A small instrument</p>
-          <h2>Don’t just read. <em>Pull a lever.</em></h2>
-        </div>
-        <p class="section-note">An illustration of deferred weight loading. The slider is not a replay of the Qualcomm measurement.</p>
-      </div>
-      <div class="lab-panel">
-        <div>
-          <h3>How much of the model stays in RAM</h3>
-          <p>Eager loading keeps every weight resident. Deferred loading leaves weights out until a step asks for them. Move the lever to see the resident set shrink. The right-hand end is the direction of the reported result: about 90% less peak RAM.</p>
-          <label class="lever" for="defer">Share of weights left waiting <output id="defer-out" for="defer">90%</output></label>
-          <input id="defer" type="range" min="0" max="100" value="90" aria-describedby="ram-note">
-          <p id="ram-note" class="ram-note" aria-live="polite"></p>
-        </div>
-        <div class="meter" aria-hidden="true">
-          <p class="eyebrow">Resident weights</p>
-          <div class="blocks" id="blocks"></div>
-          <p class="meter-caption" id="meter-caption"></p>
-        </div>
-      </div>
-    </section>
-
     <section class="block-section wrap" id="now">
       <div class="section-head">
         <div>
-          <p class="eyebrow">05 / On the bench</p>
+          <p class="eyebrow">04 / On the bench</p>
           <h2>What I’m <em>thinking about.</em></h2>
         </div>
         <p class="section-note">Interests I keep coming back to. These are directions, not papers.</p>
@@ -408,7 +383,7 @@
       <div class="wrap about-grid">
         <div>
           <img class="portrait-lg" src="images/photo.jpg?v=4" width="420" height="520" alt="Sandhya Rani">
-          <p class="eyebrow">06 / The person at the keyboard</p>
+          <p class="eyebrow">05 / The person at the keyboard</p>
           <h2>On-device models. Smaller memory. <em>Same task.</em></h2>
           <p class="sig">Sandhya <span aria-hidden="true">♥</span></p>
         </div>
@@ -426,7 +401,7 @@
     </section>
 
     <section class="block-section wrap" id="short">
-      <p class="eyebrow">07 / The short version</p>
+      <p class="eyebrow">06 / The short version</p>
       <h2>A little less bio. A little more <em>point of view.</em></h2>
       <p class="section-lead">For introductions, collaborations, and conversations about models that have to run on a real device.</p>
       <div class="short-grid">
@@ -460,7 +435,6 @@
         <small>Hyderabad · Qualcomm · IIT Hyderabad</small>
       </span>
     </a>
-    <p>Sandhya Rani · Models that fit the device.<br><span>Personal site. Views are my own.</span></p>
     <nav class="social" aria-label="Social profiles">
       <a href="mailto:sranisandhya@gmail.com">Email <span aria-hidden="true">↗</span></a>
       <a href="https://github.com/sandhyaiit">GitHub <span aria-hidden="true">↗</span></a>
@@ -609,7 +583,7 @@
         <p>The 90% peak-RAM figure, the DirectML operators, the Primera internship, and the Hopnob internship are described from Sandhya’s own account of that work. They are not independently reproduced on this page.</p>
       </li>
       <li>
-        <p>Project write-ups link to the GitHub repositories. The lab slider shows the idea of deferred loading. It does not replay the Qualcomm measurement. The hero drawing is an original concept illustration.</p>
+        <p>Project write-ups link to the GitHub repositories. The hero drawing is an original concept illustration.</p>
       </li>
     </ul>
   </dialog>
@@ -667,35 +641,6 @@
         more.setAttribute("aria-expanded", open ? "true" : "false");
         more.textContent = open ? "Hide earlier repositories" : "Earlier repositories";
       });
-
-      var range = document.getElementById("defer");
-      var out = document.getElementById("defer-out");
-      var note = document.getElementById("ram-note");
-      var caption = document.getElementById("meter-caption");
-      var blocks = document.getElementById("blocks");
-      for (var i = 0; i < 10; i++) {
-        var block = document.createElement("span");
-        blocks.appendChild(block);
-      }
-      function renderRam() {
-        var waiting = Number(range.value);
-        var resident = 100 - waiting;
-        var filled = Math.round(resident / 10);
-        out.textContent = waiting + "%";
-        Array.prototype.forEach.call(blocks.children, function (block, index) {
-          block.classList.toggle("on", index < filled);
-        });
-        caption.textContent = resident + "% resident";
-        if (waiting === 0) {
-          note.textContent = "Nothing is waiting. The whole model is resident, so peak RAM is the full load.";
-        } else if (waiting >= 90) {
-          note.textContent = "Most weights stay out until a step needs them. The measured Qualcomm run reported about a 90% drop in peak RAM. This slider only illustrates that direction.";
-        } else {
-          note.textContent = "About " + resident + "% of the eager-load footprint stays resident. The rest waits until a step asks for it. Illustrative, not a measurement.";
-        }
-      }
-      range.addEventListener("input", renderRam);
-      renderRam();
 
       var lines = [
         "Load the weight when the step needs it. The rest of the model can wait.",
