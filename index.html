@@ -23,7 +23,6 @@
     <nav id="nav" aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
-      <a href="#speaking">Speaking</a>
       <a href="#now">Now</a>
       <a href="#about">About</a>
     </nav>
@@ -221,18 +220,24 @@
 
         <article class="work-card tone-ink">
           <div class="work-figure" aria-hidden="true">
-            <svg viewBox="0 0 280 130">
-              <rect x="24" y="28" width="180" height="8" rx="4" fill="#f5f3ed" opacity=".85"/>
-              <rect x="24" y="48" width="150" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
-              <rect x="24" y="68" width="200" height="8" rx="4" fill="#e2f18b"/>
-              <rect x="24" y="88" width="120" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
+            <svg viewBox="0 0 280 130" role="img" aria-label="User-written lines sorted into product categories">
+              <text x="16" y="22" font-size="10" font-family="DM Mono, monospace" fill="#f5f3ed" opacity=".7">USER TEXT</text>
+              <rect x="16" y="32" width="118" height="8" rx="4" fill="#f5f3ed" opacity=".85"/>
+              <rect x="16" y="48" width="96" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
+              <rect x="16" y="64" width="110" height="8" rx="4" fill="#f5f3ed" opacity=".45"/>
+              <path d="M142 52 H164" stroke="#e2f18b"/>
+              <path d="M156 46 L168 52 L156 58" fill="none" stroke="#e2f18b"/>
+              <rect x="176" y="28" width="88" height="22" rx="11" fill="#e2f18b"/>
+              <text x="220" y="43" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#282333">Category</text>
+              <rect x="176" y="58" width="72" height="22" rx="11" fill="none" stroke="#f5f3ed"/>
+              <text x="212" y="73" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">Product</text>
             </svg>
           </div>
           <div class="work-body">
-            <h3>What the reviews were saying</h3>
-            <p>NLP on user-generated content, so product categories followed the language people actually used.</p>
-            <p class="phrase">In the text.</p>
-            <p class="stat-note">A short remote internship, with the product team.</p>
+            <h3>NLP for product categorization</h3>
+            <p>Analyzed user-generated content to understand the products, then worked with the team to add NLP that improved how those products were categorized.</p>
+            <p class="phrase">Categorized.</p>
+            <p class="stat-note">Remote internship, with the product team.</p>
             <p class="venue">Hopnob Enterprises · May – June 2023</p>
             <button class="dig" type="button" data-open="dlg-hopnob">Read the work <span aria-hidden="true">↗</span></button>
           </div>
@@ -278,17 +283,12 @@
 
       <div class="project-grid">
         <article class="project tone-purple" data-tags="language deploy">
-          <div class="work-figure" aria-hidden="true">
-            <svg viewBox="0 0 280 110">
-              <rect x="16" y="28" width="86" height="54" rx="10" fill="#fff" stroke="#282333"/>
-              <text x="59" y="59" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Gemma</text>
-              <rect x="114" y="40" width="52" height="30" rx="8" fill="#282333"/>
-              <text x="140" y="59" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">LoRA</text>
-              <path d="M166 55 H188" stroke="#282333"/>
-              <rect x="188" y="24" width="76" height="36" rx="16" fill="#fff" stroke="#282333"/>
-              <text x="226" y="46" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#282333">Chat</text>
-              <rect x="210" y="66" width="40" height="18" rx="8" fill="#282333"/>
-            </svg>
+          <div class="work-figure gemma-figure">
+            <div class="gemma-demo">
+              <p class="gemma-user" id="gemma-user"></p>
+              <p class="gemma-reply" id="gemma-reply"></p>
+              <button type="button" class="gemma-next" id="gemma-next">Next turn</button>
+            </div>
           </div>
           <div class="project-body">
             <p class="card-kicker"><span>01 / Language</span><span>2025</span></p>
@@ -300,13 +300,11 @@
         </article>
         <article class="project tone-lime" data-tags="deploy">
           <div class="work-figure" aria-hidden="true">
-            <svg viewBox="0 0 280 110">
-              <text x="28" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">FLOAT32</text>
-              <rect x="28" y="38" width="100" height="16" rx="4" fill="#282333"/>
-              <text x="156" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">INT8</text>
-              <rect x="156" y="38" width="36" height="16" rx="4" fill="#282333"/>
-              <path d="M40 78 C70 78, 90 70, 120 70 H200" fill="none" stroke="#282333" stroke-width="1.4"/>
-              <circle cx="210" cy="70" r="4" fill="#282333"/>
+            <svg viewBox="0 0 280 120" role="img" aria-label="A funnel from a wide float32 model down to a narrow int8 model">
+              <text x="140" y="16" text-anchor="middle" font-size="11" font-family="DM Mono, monospace" fill="#706978">FLOAT32</text>
+              <polygon points="36,24 244,24 188,72 92,72" fill="#282333"/>
+              <rect x="112" y="72" width="56" height="28" rx="6" fill="#e2f18b" stroke="#282333"/>
+              <text x="140" y="90" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">int8</text>
             </svg>
           </div>
           <div class="project-body">
@@ -338,16 +336,26 @@
         </article>
         <article class="project tone-slate" data-tags="vision">
           <div class="work-figure" aria-hidden="true">
-            <svg viewBox="0 0 280 110">
-              <rect x="22" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
-              <rect x="105" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
-              <rect x="188" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
-              <path d="M34 70 L58 46 L78 62" fill="none" stroke="#282333" stroke-width="1.6"/>
-              <path d="M118 68 L140 50 L162 66" fill="none" stroke="#282333" stroke-width="1.6"/>
-              <path d="M200 72 L224 44 L244 64" fill="none" stroke="#282333" stroke-width="1.6"/>
-              <text x="57" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">JP</text>
-              <text x="140" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">IN</text>
-              <text x="223" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">CZ</text>
+            <svg viewBox="0 0 280 120" role="img" aria-label="Three roads, in Japan, India, and the Czech Republic, each with a different pothole">
+              <g>
+                <rect x="18" y="28" width="74" height="70" rx="8" fill="#d9d3c8"/>
+                <ellipse cx="46" cy="62" rx="16" ry="9" fill="#3a342c"/>
+                <ellipse cx="62" cy="78" rx="8" ry="5" fill="#2a261f"/>
+                <text x="55" y="22" text-anchor="middle" font-size="11" font-family="DM Mono, monospace" fill="#706978">JP</text>
+              </g>
+              <g>
+                <rect x="103" y="28" width="74" height="70" rx="8" fill="#d9d3c8"/>
+                <ellipse cx="140" cy="58" rx="20" ry="11" fill="#3a342c"/>
+                <ellipse cx="128" cy="80" rx="10" ry="6" fill="#2a261f"/>
+                <ellipse cx="158" cy="84" rx="6" ry="4" fill="#4a4338"/>
+                <text x="140" y="22" text-anchor="middle" font-size="11" font-family="DM Mono, monospace" fill="#706978">IN</text>
+              </g>
+              <g>
+                <rect x="188" y="28" width="74" height="70" rx="8" fill="#d9d3c8"/>
+                <ellipse cx="214" cy="70" rx="12" ry="8" fill="#3a342c"/>
+                <ellipse cx="236" cy="54" rx="9" ry="6" fill="#2a261f"/>
+                <text x="225" y="22" text-anchor="middle" font-size="11" font-family="DM Mono, monospace" fill="#706978">CZ</text>
+              </g>
             </svg>
           </div>
           <div class="project-body">
@@ -359,16 +367,11 @@
           </div>
         </article>
         <article class="project tone-purple" data-tags="language">
-          <div class="work-figure" aria-hidden="true">
-            <svg viewBox="0 0 280 110">
-              <text x="28" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">NEWS</text>
-              <rect x="28" y="38" width="70" height="22" rx="11" fill="#282333"/>
-              <text x="63" y="53" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">Person</text>
-              <text x="150" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">CLINICAL</text>
-              <rect x="150" y="38" width="64" height="22" rx="11" fill="#fff" stroke="#282333"/>
-              <text x="182" y="53" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#282333">Drug</text>
-              <path d="M108 49 H140" stroke="#282333" stroke-dasharray="3 3"/>
-            </svg>
+          <div class="work-figure">
+            <div class="ner-demo">
+              <p><span class="ent per">Alex<small>PER</small></span> flew to <span class="ent loc">Paris<small>LOC</small></span>.</p>
+              <p>Treat with <span class="ent drug">aspirin<small>DRUG</small></span> today.</p>
+            </div>
           </div>
           <div class="project-body">
             <p class="card-kicker"><span>05 / Language</span><span>2023</span></p>
@@ -424,24 +427,10 @@
       </div>
     </section>
 
-    <section class="block-section wrap" id="speaking">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">03 / In the room</p>
-          <h2>Out of the notes. <em>Into the room.</em></h2>
-        </div>
-      </div>
-      <article class="talk">
-        <p class="eyebrow">June 2025 · PVPSIT</p>
-        <h3>The sentence the window cut in half</h3>
-        <p>A faculty development session on retrieval-augmented generation. The model answers from a passage you retrieved, and that passage stops one sentence before the fact that decides the question. We walked through chunking, what a sliding window keeps, and how to tell a grounded answer from a fluent one.</p>
-      </article>
-    </section>
-
     <section class="block-section wrap" id="now">
       <div class="section-head">
         <div>
-          <p class="eyebrow">04 / On the bench</p>
+          <p class="eyebrow">03 / On the bench</p>
           <h2>What I’m <em>thinking about.</em></h2>
         </div>
         <p class="section-note">Interests I keep coming back to. These are directions, not papers.</p>
@@ -476,7 +465,7 @@
       <div class="wrap about-grid">
         <div>
           <img class="portrait-lg" src="images/photo.jpg?v=4" width="420" height="520" alt="Sandhya Rani">
-          <p class="eyebrow">05 / The person at the keyboard</p>
+          <p class="eyebrow">04 / The person at the keyboard</p>
           <h2>On-device models. Smaller memory. <em>Same task.</em></h2>
           <p class="sig">Sandhya <span aria-hidden="true">♥</span></p>
         </div>
@@ -494,7 +483,7 @@
     </section>
 
     <section class="block-section wrap" id="short">
-      <p class="eyebrow">06 / The short version</p>
+      <p class="eyebrow">05 / The short version</p>
       <h2>A little less bio. A little more <em>point of view.</em></h2>
       <p class="section-lead">For introductions, collaborations, and conversations about models that have to run on a real device.</p>
       <div class="short-grid">
@@ -604,7 +593,7 @@
   <dialog id="dlg-hopnob" class="sheet">
     <button class="sheet-close" type="button" data-close>Close</button>
     <p class="eyebrow">Data science intern · Hopnob Enterprises · May – June 2023 · Remote</p>
-    <h2>What the reviews were saying</h2>
+    <h2>NLP for product categorization</h2>
     <ul>
       <li>Utilized NLP methods to analyze user-generated content for enhanced product understanding.</li>
       <li>Collaborated with cross-functional teams to integrate NLP features for improved product categorization.</li>
@@ -724,6 +713,24 @@
             card.hidden = !show;
           });
         });
+      });
+
+      var gemmaTurns = [
+        ["You: Thanks for staying late.", "I appreciate you staying. It helped."],
+        ["You: Say that more plainly.", "Thank you for staying. It made the work easier."],
+        ["You: Hold this one out of training.", "Held out, so the eval is not text the adapter just saw."]
+      ];
+      var gemmaIndex = 0;
+      var gemmaUser = document.getElementById("gemma-user");
+      var gemmaReply = document.getElementById("gemma-reply");
+      function showGemma() {
+        gemmaUser.textContent = gemmaTurns[gemmaIndex][0];
+        gemmaReply.textContent = gemmaTurns[gemmaIndex][1];
+      }
+      showGemma();
+      document.getElementById("gemma-next").addEventListener("click", function () {
+        gemmaIndex = (gemmaIndex + 1) % gemmaTurns.length;
+        showGemma();
       });
 
       var lines = [

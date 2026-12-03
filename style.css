@@ -415,6 +415,61 @@ h3 {
 .tone-ink .work-figure { background: #232838; }
 .work-figure svg { width: 100%; height: 118px; }
 
+.gemma-figure { display: block; padding: 0.7rem 0.75rem 0.55rem; }
+
+.gemma-demo { text-align: left; }
+
+.gemma-user,
+.gemma-reply { margin: 0; font-size: 0.88rem; line-height: 1.35; }
+
+.gemma-user { color: var(--muted); }
+
+.gemma-reply {
+  margin-top: 0.35rem;
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.4rem 0.55rem;
+}
+
+.gemma-next {
+  margin-top: 0.45rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  padding: 0.18rem 0.6rem;
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+
+.ner-demo {
+  width: 100%;
+  padding: 0.35rem 0.7rem;
+  text-align: left;
+  font-size: 0.98rem;
+  line-height: 2;
+}
+
+.ner-demo p { margin: 0; }
+
+.ent {
+  display: inline-block;
+  margin: 0 0.1rem;
+  padding: 0 0.28rem 0.05rem;
+  border-radius: 6px;
+  line-height: 1.4;
+}
+
+.ent small {
+  margin-left: 0.28rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+}
+
+.ent.per { background: #e2f18b; }
+.ent.loc { background: #d9c8ef; }
+.ent.drug { background: #f0c2a4; }
+
 .work-body {
   padding: 1rem 1rem 0.9rem;
 }
