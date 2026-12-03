@@ -613,12 +613,19 @@ input[type="range"] {
 
 .chips > li {
   background: #fff;
-  border: 1px solid var(--line);
+  color: var(--ink);
+  border: 1px solid var(--ink);
   border-radius: 14px;
   padding: 0.72rem 0.8rem;
   font-size: 0.95rem;
   line-height: 1.25;
   transition: transform 0.18s ease;
+}
+
+.chips-ink > li {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
 }
 
 .chips > li:hover { transform: translateY(-3px); }
@@ -642,8 +649,9 @@ input[type="range"] {
 }
 
 .python-card li {
-  background: var(--paper);
-  border: 1px solid var(--line);
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid var(--ink);
   border-radius: 8px;
   padding: 0.22rem 0.5rem;
   font-size: 0.82rem;
