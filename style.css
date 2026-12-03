@@ -1,49 +1,41 @@
 @font-face {
-  font-family: "DM Sans";
+  font-family: "Outfit";
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 400 600;
   font-display: swap;
-  src: url("fonts/dm-sans.woff2") format("woff2");
+  src: url("fonts/outfit.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "DM Sans";
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("fonts/fraunces.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fraunces";
   font-style: italic;
-  font-weight: 400;
+  font-weight: 400 600;
   font-display: swap;
-  src: url("fonts/dm-sans-italic.woff2") format("woff2");
+  src: url("fonts/fraunces-italic.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "DM Mono";
+  font-family: "IBM Plex Mono";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("fonts/dm-mono-400.woff2") format("woff2");
+  src: url("fonts/ibm-plex-mono-400.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "DM Mono";
+  font-family: "IBM Plex Mono";
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("fonts/dm-mono-500.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Instrument Serif";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("fonts/instrument-serif.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Instrument Serif";
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("fonts/instrument-serif-italic.woff2") format("woff2");
+  src: url("fonts/ibm-plex-mono-500.woff2") format("woff2");
 }
 
 :root {
@@ -56,9 +48,9 @@
   --peach: #efcfb8;
   --slate: #d9e0dc;
   --deep: #2c3144;
-  --sans: "DM Sans", Arial, sans-serif;
-  --serif: "Instrument Serif", Georgia, serif;
-  --mono: "DM Mono", ui-monospace, monospace;
+  --sans: "Outfit", Arial, sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 * { box-sizing: border-box; }
@@ -124,26 +116,41 @@ a { color: inherit; }
   flex: none;
 }
 
-h1, h2, h3 { font-weight: 500; letter-spacing: -0.045em; }
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 560;
+  font-optical-sizing: auto;
+  letter-spacing: -0.03em;
+}
 
 h1, h2 {
-  font-size: clamp(2.7rem, 5.6vw, 5.15rem);
-  line-height: 0.94;
+  font-size: clamp(2.8rem, 5.8vw, 5.35rem);
+  line-height: 0.92;
   margin: 0;
 }
 
 h1 em, h2 em, .manifesto em {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: -0.03em;
+  font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 144;
+  background-image: linear-gradient(var(--lime), var(--lime));
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: 100% 0.28em;
+  transition: font-variation-settings 0.45s ease, background-size 0.35s ease;
+}
+
+h1:hover em, h2:hover em, .manifesto:hover em {
+  font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
+  background-size: 100% 0.42em;
 }
 
 h3 {
   margin: 0;
-  font-size: 1.45rem;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  font-size: 1.55rem;
+  line-height: 1.12;
 }
 
 .site-header {
@@ -201,7 +208,7 @@ h3 {
 
 #nav a:hover { opacity: 0.6; }
 
-.nav-cta, .btn-dark, .btn-text, .btn-line, .menu-btn, .dig, .more, .filters button, .sheet-close, #next-line, .footer-links button {
+.nav-cta, .btn-dark, .btn-text, .btn-line, .menu-btn, .dig, .more, .filters button, .tool-picks button, .sheet-close, #next-line, .footer-links button {
   cursor: pointer;
   background: none;
   border: 0;
@@ -381,6 +388,11 @@ h3 {
 .work-card, .project, .idea, .talk {
   border-radius: 18px;
   min-width: 0;
+  transition: transform 0.22s ease;
+}
+
+.work-card:hover, .project:hover, .idea:hover {
+  transform: translateY(-4px);
 }
 
 .work-card, .project {
@@ -570,9 +582,56 @@ input[type="range"] {
 
 .tools-title {
   margin: 1.8rem 0 0.7rem;
+  font-family: var(--sans);
   font-size: 1rem;
   letter-spacing: 0;
   font-weight: 600;
+}
+
+.tool-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+}
+
+.tool-picks button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.32rem 0.8rem;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tool-picks button.on,
+.tool-picks button:hover {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.tool-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.tool-group {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 0.95rem 1rem 1.05rem;
+}
+
+.tool-group h4 {
+  margin: 0 0 0.7rem;
+  font-family: var(--serif);
+  font-weight: 560;
+  font-size: 1.7rem;
+  letter-spacing: -0.03em;
 }
 
 .chips {
@@ -589,6 +648,12 @@ input[type="range"] {
   border-radius: 999px;
   padding: 0.28rem 0.7rem;
   font-size: 0.92rem;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.chips li:hover {
+  transform: translateY(-2px);
+  border-color: var(--ink);
 }
 
 .about {
@@ -747,13 +812,13 @@ input[type="range"] {
     grid-template-columns: 1fr;
   }
   .question { padding-left: 0; border-left: 0; padding-top: 1rem; border-top: 1px solid var(--line); }
-  .project-grid, .now-grid { grid-template-columns: 1fr 1fr; }
+  .project-grid, .now-grid, .tool-groups { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 680px) {
   .wrap { width: min(1160px, calc(100% - 32px)); }
   h1, h2 { font-size: clamp(2.4rem, 12vw, 3.4rem); }
-  .work-grid, .project-grid, .now-grid, .site-footer { grid-template-columns: 1fr; }
+  .work-grid, .project-grid, .now-grid, .tool-groups, .site-footer { grid-template-columns: 1fr; }
   .hero-foot { grid-template-columns: 1fr auto; }
   .keywords { display: none; }
   .portrait-lg { height: 230px; }
