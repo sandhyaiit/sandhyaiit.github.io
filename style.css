@@ -128,9 +128,9 @@ h1, h2 {
   margin: 0;
 }
 
-h1 { font-size: clamp(2.45rem, 4.6vw, 4.1rem); }
+h1 { font-size: clamp(2.7rem, 5.1vw, 4.6rem); }
 
-h2 { font-size: clamp(1.95rem, 3.2vw, 2.85rem); }
+h2 { font-size: clamp(2.25rem, 3.8vw, 3.45rem); }
 
 h1 em, h2 em, .manifesto em {
   font-family: var(--serif);
@@ -584,11 +584,22 @@ input[type="range"] {
 }
 
 .tools-title {
-  margin: 1.8rem 0 0.7rem;
+  margin: 1.8rem 0 0.85rem;
   font-family: var(--sans);
   font-size: 1rem;
   letter-spacing: 0;
   font-weight: 600;
+}
+
+.skill-block + .skill-block { margin-top: 0.95rem; }
+
+.skill-label {
+  margin: 0 0 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 .chips {
@@ -768,8 +779,8 @@ input[type="range"] {
 
 @media (max-width: 680px) {
   .wrap { width: min(1160px, calc(100% - 32px)); }
-  h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
-  h2 { font-size: clamp(1.75rem, 7.5vw, 2.35rem); }
+  h1 { font-size: clamp(2.4rem, 11vw, 3.35rem); }
+  h2 { font-size: clamp(2rem, 8.5vw, 2.7rem); }
   .work-grid, .project-grid, .now-grid, .site-footer { grid-template-columns: 1fr; }
   .hero-foot { grid-template-columns: 1fr auto; }
   .keywords { display: none; }
