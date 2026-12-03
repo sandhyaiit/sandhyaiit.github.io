@@ -84,7 +84,7 @@
 
       <div class="hero-foot">
         <p>On the device</p>
-        <p class="keywords"><span>LLM inference</span><span>Sensitivity</span><span>On-device memory</span><span>Smaller models</span></p>
+        <p class="keywords"><span>LLM inference</span><span>LLM Sensitivity analysis</span><span>On-device memory</span><span>Smaller models</span><span>WoS</span></p>
         <a class="scroll-cue" href="#work" aria-label="Scroll to work">↓</a>
       </div>
     </section>
@@ -150,6 +150,31 @@
             <p class="stat-note">Google BERT, Intel BERT, and CLIP models.</p>
             <p class="venue">Qualcomm R&amp;D · open source</p>
             <button class="dig" type="button" data-open="dlg-oss">Read the work <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+
+        <article class="work-card tone-peach">
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 130" role="img" aria-label="Model results checked against KPIs, then added to a model zoo">
+              <rect x="24" y="28" width="70" height="74" rx="8" fill="#fff" stroke="#282333"/>
+              <rect x="36" y="44" width="46" height="8" rx="3" fill="#282333"/>
+              <rect x="36" y="60" width="32" height="8" rx="3" fill="#282333" opacity=".4"/>
+              <rect x="36" y="76" width="40" height="8" rx="3" fill="#282333" opacity=".4"/>
+              <text x="59" y="24" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">KPI</text>
+              <path d="M102 64 H128" stroke="#282333"/>
+              <path d="M120 58 L132 64 L120 70" fill="none" stroke="#282333"/>
+              <rect x="136" y="36" width="120" height="58" rx="10" fill="#282333"/>
+              <text x="196" y="62" text-anchor="middle" font-size="13" font-family="DM Sans, Arial" fill="#f5f3ed">Model Zoo</text>
+              <text x="196" y="80" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">50+</text>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3>Microsoft models, measured on the NPU</h3>
+            <p>Evaluated Microsoft models and benchmarked KPIs on the NPU. When a metric was missed, reported the gap, analyzed it, and fixed it.</p>
+            <p class="stat"><strong>50+</strong><span>optimized models in the Model Zoo</span></p>
+            <p class="stat-note">Onboarded after the gaps were solved.</p>
+            <p class="venue">Qualcomm R&amp;D · Sept 2024 – now</p>
+            <button class="dig" type="button" data-open="dlg-zoo">Read the work <span aria-hidden="true">↗</span></button>
           </div>
         </article>
 
@@ -539,6 +564,17 @@
       <li>Contributed Mistral support in Microsoft Olive-Recipes and conducted sensitivity analysis for QAIRT, enabling optimized AI model deployment and improved inference performance on Snapdragon NPUs. <a href="https://github.com/microsoft/olive-recipes/commit/48c7793203beeae21b7c1bd5d5df574834724ac3">View the commit ↗</a></li>
       <li>Implemented Gamma SFixed16 support in ONNX Runtime QNN, extending support for quantized model inference on Qualcomm Snapdragon NPUs. <a href="https://github.com/onnxruntime/onnxruntime-qnn/commit/c479557329c9a756e40d94db22a7ea0711b290ed">View the commit ↗</a></li>
       <li>Developed model configurations and inference optimization workflows for Google BERT, Intel BERT, and CLIP models in Microsoft Olive (now Olive-Recipes), enabling efficient model evaluation and improving inference performance compared to QAIRT.</li>
+    </ul>
+  </dialog>
+
+  <dialog id="dlg-zoo" class="sheet">
+    <button class="sheet-close" type="button" data-close>Close</button>
+    <p class="eyebrow">Qualcomm R&amp;D · Sept 2024 – now · India</p>
+    <h2>Microsoft models, measured on the NPU</h2>
+    <ul>
+      <li>Evaluated Microsoft models and benchmarked KPIs on the NPU.</li>
+      <li>Reported and solved performance gaps with detailed analysis when metrics were unmet.</li>
+      <li>Onboarded 50+ optimized models into the Model Zoo.</li>
     </ul>
   </dialog>
 

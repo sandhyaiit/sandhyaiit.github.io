@@ -326,13 +326,9 @@ h3 {
   gap: 0.35rem 1.1rem;
 }
 
-.keywords span::before {
-  content: "✳";
-  margin-right: 0.7rem;
-  color: var(--muted);
+.keywords span:not(:last-child)::after {
+  content: ",";
 }
-
-.keywords span:first-child::before { content: none; }
 
 .scroll-cue {
   width: 36px;
