@@ -124,10 +124,13 @@ h1, h2, h3 {
 }
 
 h1, h2 {
-  font-size: clamp(2.8rem, 5.8vw, 5.35rem);
-  line-height: 0.92;
+  line-height: 1.02;
   margin: 0;
 }
+
+h1 { font-size: clamp(2.45rem, 4.6vw, 4.1rem); }
+
+h2 { font-size: clamp(1.95rem, 3.2vw, 2.85rem); }
 
 h1 em, h2 em, .manifesto em {
   font-family: var(--serif);
@@ -622,7 +625,7 @@ input[type="range"] {
   margin-bottom: 1.3rem;
 }
 
-.about h2 { font-size: clamp(2.4rem, 4vw, 3.7rem); margin-top: 0.7rem; }
+.about h2 { margin-top: 0.7rem; }
 
 .sig {
   display: flex;
@@ -765,7 +768,8 @@ input[type="range"] {
 
 @media (max-width: 680px) {
   .wrap { width: min(1160px, calc(100% - 32px)); }
-  h1, h2 { font-size: clamp(2.4rem, 12vw, 3.4rem); }
+  h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
+  h2 { font-size: clamp(1.75rem, 7.5vw, 2.35rem); }
   .work-grid, .project-grid, .now-grid, .site-footer { grid-template-columns: 1fr; }
   .hero-foot { grid-template-columns: 1fr auto; }
   .keywords { display: none; }
