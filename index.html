@@ -278,57 +278,150 @@
 
       <div class="project-grid">
         <article class="project tone-purple" data-tags="language deploy">
-          <p class="card-kicker"><span>01 / Language</span><span>2025</span></p>
-          <h3>Gemma, tuned and then talked to</h3>
-          <p>LoRA on Gemma, then a Streamlit chat in front of the adapter. Fifty conversations held out after a fixed shuffle.</p>
-          <p class="phrase">LoRA.</p>
-          <button class="dig" type="button" data-open="dlg-gemma">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <rect x="16" y="28" width="86" height="54" rx="10" fill="#fff" stroke="#282333"/>
+              <text x="59" y="59" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Gemma</text>
+              <rect x="114" y="40" width="52" height="30" rx="8" fill="#282333"/>
+              <text x="140" y="59" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">LoRA</text>
+              <path d="M166 55 H188" stroke="#282333"/>
+              <rect x="188" y="24" width="76" height="36" rx="16" fill="#fff" stroke="#282333"/>
+              <text x="226" y="46" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#282333">Chat</text>
+              <rect x="210" y="66" width="40" height="18" rx="8" fill="#282333"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>01 / Language</span><span>2025</span></p>
+            <h3>Gemma, tuned and then talked to</h3>
+            <p>LoRA on Gemma, then a Streamlit chat in front of the adapter. Fifty conversations held out after a fixed shuffle.</p>
+            <p class="phrase">LoRA.</p>
+            <button class="dig" type="button" data-open="dlg-gemma">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
         <article class="project tone-lime" data-tags="deploy">
-          <p class="card-kicker"><span>02 / Smaller models</span><span>2024</span></p>
-          <h3>Battery health, then packed to int8</h3>
-          <p>State of health on the Oxford cells. A float model, then the same estimator packed from float32 to int8.</p>
-          <p class="stat"><strong>int8</strong><span>from float32</span></p>
-          <button class="dig" type="button" data-open="dlg-soh">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <text x="28" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">FLOAT32</text>
+              <rect x="28" y="38" width="100" height="16" rx="4" fill="#282333"/>
+              <text x="156" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">INT8</text>
+              <rect x="156" y="38" width="36" height="16" rx="4" fill="#282333"/>
+              <path d="M40 78 C70 78, 90 70, 120 70 H200" fill="none" stroke="#282333" stroke-width="1.4"/>
+              <circle cx="210" cy="70" r="4" fill="#282333"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>02 / Smaller models</span><span>2024</span></p>
+            <h3>Battery health, then packed to int8</h3>
+            <p>State of health on the Oxford cells. A float model, then the same estimator packed from float32 to int8.</p>
+            <p class="stat"><strong>int8</strong><span>from float32</span></p>
+            <button class="dig" type="button" data-open="dlg-soh">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
         <article class="project tone-peach" data-tags="language deploy">
-          <p class="card-kicker"><span>03 / Language</span><span>2023</span></p>
-          <h3>A tiny BERT that still passes</h3>
-          <p>BERT-base distilled into BERT-tiny in one step, task first. The question was how much of the teacher you can throw away.</p>
-          <p class="stat"><strong>83.4%</strong><span>accuracy, 96% fewer parameters</span></p>
-          <button class="dig" type="button" data-open="dlg-bert">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <rect x="24" y="22" width="78" height="66" rx="10" fill="#fff" stroke="#282333"/>
+              <text x="63" y="60" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#282333">Base</text>
+              <path d="M112 55 H150" stroke="#282333"/>
+              <path d="M142 49 L154 55 L142 61" fill="none" stroke="#282333"/>
+              <rect x="162" y="36" width="86" height="38" rx="10" fill="#282333"/>
+              <text x="205" y="59" text-anchor="middle" font-size="12" font-family="DM Sans, Arial" fill="#f5f3ed">Tiny</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>03 / Language</span><span>2023</span></p>
+            <h3>A tiny BERT that still passes</h3>
+            <p>BERT-base distilled into BERT-tiny in one step, task first. The question was how much of the teacher you can throw away.</p>
+            <p class="stat"><strong>83.4%</strong><span>accuracy, 96% fewer parameters</span></p>
+            <button class="dig" type="button" data-open="dlg-bert">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
         <article class="project tone-slate" data-tags="vision">
-          <p class="card-kicker"><span>04 / Vision</span><span>2023</span></p>
-          <h3>The same crack, three countries</h3>
-          <p>Road damage does not look the same in Japan, India, and the Czech Republic. SSD MobileNet was the model I kept.</p>
-          <p class="stat"><strong>26,620</strong><span>smartphone photos</span></p>
-          <button class="dig" type="button" data-open="dlg-road">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <rect x="22" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
+              <rect x="105" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
+              <rect x="188" y="24" width="70" height="62" rx="8" fill="#fff" stroke="#282333"/>
+              <path d="M34 70 L58 46 L78 62" fill="none" stroke="#282333" stroke-width="1.6"/>
+              <path d="M118 68 L140 50 L162 66" fill="none" stroke="#282333" stroke-width="1.6"/>
+              <path d="M200 72 L224 44 L244 64" fill="none" stroke="#282333" stroke-width="1.6"/>
+              <text x="57" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">JP</text>
+              <text x="140" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">IN</text>
+              <text x="223" y="40" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">CZ</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>04 / Vision</span><span>2023</span></p>
+            <h3>The same crack, three countries</h3>
+            <p>Road damage does not look the same in Japan, India, and the Czech Republic. SSD MobileNet was the model I kept.</p>
+            <p class="stat"><strong>26,620</strong><span>smartphone photos</span></p>
+            <button class="dig" type="button" data-open="dlg-road">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
         <article class="project tone-purple" data-tags="language">
-          <p class="card-kicker"><span>05 / Language</span><span>2023</span></p>
-          <h3>Names that change with the domain</h3>
-          <p>A BiLSTM-CRF for a target domain that does not have enough labeled text of its own.</p>
-          <p class="phrase">Shared, then split.</p>
-          <button class="dig" type="button" data-open="dlg-ner">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <text x="28" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">NEWS</text>
+              <rect x="28" y="38" width="70" height="22" rx="11" fill="#282333"/>
+              <text x="63" y="53" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#f5f3ed">Person</text>
+              <text x="150" y="28" font-size="11" font-family="DM Mono, monospace" fill="#706978">CLINICAL</text>
+              <rect x="150" y="38" width="64" height="22" rx="11" fill="#fff" stroke="#282333"/>
+              <text x="182" y="53" text-anchor="middle" font-size="11" font-family="DM Sans, Arial" fill="#282333">Drug</text>
+              <path d="M108 49 H140" stroke="#282333" stroke-dasharray="3 3"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>05 / Language</span><span>2023</span></p>
+            <h3>Names that change with the domain</h3>
+            <p>A BiLSTM-CRF for a target domain that does not have enough labeled text of its own.</p>
+            <p class="phrase">Shared, then split.</p>
+            <button class="dig" type="button" data-open="dlg-ner">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
         <article class="project tone-peach" data-tags="vision">
-          <p class="card-kicker"><span>06 / Vision</span><span>2022</span></p>
-          <h3>A dark photo, read at several depths</h3>
-          <p>Brightness, contrast, noise, and the halos people add while fixing them. MBLLEN repairs each branch, then merges.</p>
-          <p class="phrase">Several depths.</p>
-          <button class="dig" type="button" data-open="dlg-light">Read the project <span aria-hidden="true">↗</span></button>
+          <div class="work-figure" aria-hidden="true">
+            <svg viewBox="0 0 280 110">
+              <rect x="24" y="26" width="64" height="58" rx="8" fill="#282333"/>
+              <rect x="108" y="34" width="64" height="50" rx="8" fill="#6d6578"/>
+              <rect x="192" y="26" width="64" height="58" rx="8" fill="#fff" stroke="#282333"/>
+              <path d="M96 55 H104 M176 55 H188" stroke="#282333"/>
+              <text x="56" y="22" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">DARK</text>
+              <text x="224" y="22" text-anchor="middle" font-size="10" font-family="DM Mono, monospace" fill="#706978">MERGED</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <p class="card-kicker"><span>06 / Vision</span><span>2022</span></p>
+            <h3>A dark photo, read at several depths</h3>
+            <p>Brightness, contrast, noise, and the halos people add while fixing them. MBLLEN repairs each branch, then merges.</p>
+            <p class="phrase">Several depths.</p>
+            <button class="dig" type="button" data-open="dlg-light">Read the project <span aria-hidden="true">↗</span></button>
+          </div>
         </article>
       </div>
 
-      <button type="button" class="more" aria-expanded="false">Earlier repositories</button>
-      <ul class="earlier" hidden>
-        <li><a href="https://github.com/sandhyaiit/facial-emotion-recognition">Faces, and the expression on them <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/sandhyaiit/human-activity-recognition">What a phone’s sensors say you are doing <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/sandhyaiit/Movie-Recommendation">A small movie recommender behind Flask <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/sandhyaiit/credit-card-fraud-detection">Fraud, as a rare class <span aria-hidden="true">↗</span></a></li>
-        <li><a href="https://github.com/sandhyaiit/Customer-Churn-using-ANN">Who is about to leave <span aria-hidden="true">↗</span></a></li>
-      </ul>
+      <h3 class="tools-title">Earlier repositories</h3>
+      <div class="mini-grid">
+        <a class="mini" href="https://github.com/sandhyaiit/facial-emotion-recognition">
+          <span>Vision</span>
+          <strong>Faces, and the expression on them</strong>
+        </a>
+        <a class="mini" href="https://github.com/sandhyaiit/human-activity-recognition">
+          <span>Sensors</span>
+          <strong>What a phone’s sensors say you are doing</strong>
+        </a>
+        <a class="mini" href="https://github.com/sandhyaiit/Movie-Recommendation">
+          <span>Recommend</span>
+          <strong>A small movie recommender behind Flask</strong>
+        </a>
+        <a class="mini" href="https://github.com/sandhyaiit/credit-card-fraud-detection">
+          <span>Rare class</span>
+          <strong>Fraud, as a rare class</strong>
+        </a>
+        <a class="mini" href="https://github.com/sandhyaiit/Customer-Churn-using-ANN">
+          <span>Tabular</span>
+          <strong>Who is about to leave</strong>
+        </a>
+      </div>
     </section>
 
     <section class="block-section wrap" id="speaking">
@@ -631,15 +724,6 @@
             card.hidden = !show;
           });
         });
-      });
-
-      var more = document.querySelector(".more");
-      var earlier = document.querySelector(".earlier");
-      more.addEventListener("click", function () {
-        var open = earlier.hidden;
-        earlier.hidden = !open;
-        more.setAttribute("aria-expanded", open ? "true" : "false");
-        more.textContent = open ? "Hide earlier repositories" : "Earlier repositories";
       });
 
       var lines = [
